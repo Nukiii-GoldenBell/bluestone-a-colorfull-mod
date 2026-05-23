@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "bluestone-a-colorfull-mod",
+	"version": "${version}",
+	"name": "Bluestone : A colorfull mod",
+	"description": "Bluestone : A Colorfull Mod add 16 MORE Variants of dyes!",
+	"authors": [
+		"Bluestone"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/bluestone-a-colorfull-mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"bluestone.acolorfullmod.BluestoneAColorfullMod"
+		],
+		"client": [
+			"bluestone.acolorfullmod.client.BluestoneAColorfullModClient"
+		]
+	},
+	"mixins": [
+		"bluestone-a-colorfull-mod.mixins.json",
+		{
+			"config": "bluestone-a-colorfull-mod.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
